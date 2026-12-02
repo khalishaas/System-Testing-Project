@@ -1,0 +1,18 @@
+# Sensitive information
+keys/
+Index.txt
+identitas.txt
+identitas_anggota.txt
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# System files
+.DS_Store
+Thumbs.db
