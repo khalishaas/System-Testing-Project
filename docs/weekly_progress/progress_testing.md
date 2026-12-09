@@ -1,4 +1,4 @@
-# Progress Session 1
+# Progress Activity 
 
 
 | No. | Date | Activity | PIC / Contributor | Details |
@@ -9,7 +9,7 @@
 
 # Meeting Notes
 
-- Discussion:
+- Discussion: 
 - Decisions:
 - Pending tasks:
 - Next session:
