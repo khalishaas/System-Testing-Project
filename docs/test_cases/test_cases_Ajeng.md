@@ -1,4 +1,4 @@
-# Test Case 1: Register Account Successfully – FRONT END Discord
+## Test Case 1: Register Account Successfully – FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -13,7 +13,7 @@
 | Actual Result | The registration process was completed successfully using valid information that followed all Discord registration requirements. The account was successfully created. |
 | Status | PASS |
 
-# Test Case 2: Login Account Successfully – FRONT END Discord
+## Test Case 2: Login Account Successfully – FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -28,7 +28,7 @@
 | Actual Result | The user successfully logged in using valid account credentials and was redirected to the Discord application homepage. |
 | Status | PASS |
 
-# Test Case 3: Create First Discord Server Successfully – FRONT END Discord
+## Test Case 3: Create First Discord Server Successfully – FRONT END Discord
 
 | Attribute | Description |
 |---|---|
