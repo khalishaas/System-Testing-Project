@@ -28,3 +28,17 @@
 | Actual Result | The user successfully logged in using valid account credentials and was redirected to the Discord application homepage. |
 | Status | PASS |
 
+# Test Case 3: Create First Discord Server Successfully – FRONT END Discord
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-FE-03 |
+| Test Scenario | Verify successful creation of the first Discord server by following the required steps |
+| Application | Discord |
+| Feature | Create Server |
+| Test Type | Positive Testing |
+| Preconditions | User has successfully logged in to an existing Discord account and has not created a server yet. |
+| Test Steps | 1. Open the Discord application. 2. Click the Add a Server (+) button on the server sidebar. 3. Select the "Create My Own" option. 4. Choose the appropriate server type, such as "For me and my friends" or "For a club or community". 5. Enter a valid server name. 6. Upload a server icon if desired. 7. Click the "Create" button to complete the process. |
+| Expected Result | The system successfully creates the first Discord server. The newly created server appears in the server sidebar, and the user is redirected to the new server. |
+| Actual Result | The first Discord server was successfully created using the required information. The server appeared in the server sidebar, and the user was redirected to the newly created server. |
+| Status | PASS |
