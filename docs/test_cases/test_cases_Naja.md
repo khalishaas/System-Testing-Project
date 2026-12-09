@@ -3,7 +3,7 @@
 
 | Attribute | Description |
 |---|---|
-| Test Case ID | TC-FE-03 |
+| Test Case ID | TC-FE-11 |
 | Test Scenario | Verify successful profile editing by updating user profile information |
 | Application | Discord |
 | Feature | Edit Profile |
