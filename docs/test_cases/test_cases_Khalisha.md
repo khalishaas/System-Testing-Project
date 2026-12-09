@@ -1,8 +1,8 @@
-## Test Case 1: Get Current Bot User - API Discord
+## Test Case 11: Get Current Bot User - API Discord
 
 | Attribute | Description |
 |---|---|
-| Test Case ID | TC-01 |
+| Test Case ID | TC-011 |
 | Test Scenario | Verify current bot user information |
 | API Endpoint | `/api/v10/users/@me` |
 | HTTP Method | GET |
