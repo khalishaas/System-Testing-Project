@@ -1,4 +1,4 @@
-# Test Case 2: Register Account Successfully – FRONT END Discord
+# Test Case 1: Register Account Successfully – FRONT END Discord
 
 | Attribute | Description |
 |---|---|
