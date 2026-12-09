@@ -2,7 +2,7 @@
 
 | Attribute | Description |
 |---|---|
-| Test Case ID | FE-REG-01 |
+| Test Case ID | TC-FE-01 |
 | Test Scenario | Verify successful account registration by following all Discord registration requirements |
 | Application | Discord |
 | Feature | User Registration |
