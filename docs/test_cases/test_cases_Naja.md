@@ -1,5 +1,5 @@
 
-## Test Case 3: Edit Profile Successfully – FRONT END Discord
+## Test Case frontend 11: Edit Profile Successfully 
 
 | Attribute | Description |
 |---|---|
