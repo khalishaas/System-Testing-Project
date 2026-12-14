@@ -1,4 +1,4 @@
-# FRONT END TESTING
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/431dd357-0d6e-4a45-b78e-3af90cc55b06" /># FRONT END TESTING
 
 ## Test Case 1: Register Account Successfully – FRONT END Discord
 
@@ -77,4 +77,99 @@
 
 # BACK END TESTING
 
+## Test Case 1: Get Guild Channels - API Discord
 
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-BE-01 |
+| Test Scenario | Verify successful retrieval of all channels within a Discord server |
+| API Endpoint | [https://discord.com/api/v10/guilds/1580247157229883536/channels?Authorization=Bot MTU4MjA1MjEzMDQzMTE3MjY4MQ.GeoO3K.YM2oDxSWuqTWwUhDf6cQUJSf_3mymyNUmYUiZc] |
+| HTTP Method | GET |
+| Preconditions | A valid Discord bot token and Guild ID are available. The bot has access to the Discord server. |
+| Test Steps | 1. Open Postman. 2. Set the HTTP method to GET. 3. Enter the Discord API endpoint with a valid Guild ID. 4. Add the bot token in the Authorization header. 5. Send the request. |
+| Expected Result | The API returns HTTP 200 OK and displays a JSON array containing the available channels within the specified Discord server. |
+| Actual Result | HTTP 200 OK. The API successfully returned the list of 12 server channels, including text channels, voice channels, and channel categories. |
+| Status | PASS |
+| Testing Result Link |
+[{"id":"1580247158941163550","type":4,"flags":0,"guild_id":"1580247157229883536","name":"Information","parent_id":null,"position":0,"permission_overwrites":[]},{"id":"1580247158941163551","type":0,"last_message_id":"1580256331225628796","flags":0,"guild_id":"1580247157229883536","name":"welcome-and-rules","parent_id":"1580247158941163550","rate_limit_per_user":0,"topic":null,"position":1,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163552","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"notes-resources","parent_id":"1580247158941163550","rate_limit_per_user":0,"topic":null,"position":2,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163553","type":4,"flags":0,"guild_id":"1580247157229883536","name":"Text Channels","parent_id":null,"position":3,"permission_overwrites":[]},{"id":"1580247158941163554","type":0,"last_message_id":"1582060508624982189","flags":0,"guild_id":"1580247157229883536","name":"general","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":4,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163555","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"homework-help","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":5,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163556","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"session-planning","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":6,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163557","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"off-topic","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":7,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163558","type":4,"flags":0,"guild_id":"1580247157229883536","name":"Voice Channels","parent_id":null,"position":8,"permission_overwrites":[]},{"id":"1580247158941163559","type":2,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"Lounge","parent_id":"1580247158941163558","rate_limit_per_user":0,"bitrate":64000,"user_limit":0,"rtc_region":null,"position":9,"permission_overwrites":[],"nsfw":false,"application_id":null},{"id":"1580247159285223615","type":2,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"Study Room 1","parent_id":"1580247158941163558","rate_limit_per_user":0,"bitrate":64000,"user_limit":0,"rtc_region":null,"position":10,"permission_overwrites":[],"nsfw":false,"application_id":null},{"id":"1580247159285223616","type":2,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"Study Room 2","parent_id":"1580247158941163558","rate_limit_per_user":0,"bitrate":64000,"user_limit":0,"rtc_region":null,"position":11,"permission_overwrites":[],"nsfw":false,"application_id":null}] |
+| Testing Date | [14 desember 2026] |
+
+## Test Case 1: Get Guild Channels - API Discord
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-BE-02 |
+| Test Scenario | Verify successful retrieval of all channels within a Discord server |
+| API Endpoint | `/api/v10/guilds/{guild_id}/channels` |
+| HTTP Method | GET |
+| Preconditions | A valid Discord bot token and Guild ID are available. The bot has access to the Discord server. |
+| Test Steps | 1. Open Postman. 2. Set the HTTP method to GET. 3. Enter the Discord API endpoint with a valid Guild ID. 4. Add the bot token in the Authorization header. 5. Send the request. |
+| Expected Result | The API returns HTTP 200 OK and displays a JSON array containing the available channels within the specified Discord server. |
+| Actual Result | To be filled in after testing. |
+| Status | PENDING |
+| Testing Result Link | [Insert Testing Result Link] |
+| Testing Date | [Insert Testing Date] |
+
+## Test Case 2: Get Channel Information - API Discord
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-BE-03 |
+| Test Scenario | Verify successful retrieval of channel information using a valid Channel ID |
+| API Endpoint | `/api/v10/channels/{channel_id}` |
+| HTTP Method | GET |
+| Preconditions | A valid Discord bot token and Channel ID are available. The bot has access to the specified channel. |
+| Test Steps | 1. Open Postman. 2. Set the HTTP method to GET. 3. Enter the Discord API endpoint with a valid Channel ID. 4. Add the bot token in the Authorization header. 5. Send the request. |
+| Expected Result | The API returns HTTP 200 OK and displays the channel information, including the channel ID, name, and type in JSON format. |
+| Actual Result | To be filled in after testing. |
+| Status | PENDING |
+| Testing Result Link | [Insert Testing Result Link] |
+| Testing Date | [Insert Testing Date] |
+
+## Test Case 3: Create Message Successfully - API Discord
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-BE-04 |
+| Test Scenario | Verify successful creation and sending of a message to a Discord channel |
+| API Endpoint | `/api/v10/channels/{channel_id}/messages` |
+| HTTP Method | POST |
+| Preconditions | A valid Discord bot token and Channel ID are available. The bot has permission to view the channel and send messages. |
+| Test Steps | 1. Open Postman. 2. Set the HTTP method to POST. 3. Enter the Discord API endpoint with a valid Channel ID. 4. Add the bot token in the Authorization header. 5. Select Body, then Raw and JSON. 6. Enter a valid message content in JSON format. 7. Send the request. |
+| Expected Result | The API returns HTTP 200 OK and displays the newly created message information, including the message ID, channel ID, and message content in JSON format. |
+| Actual Result | To be filled in after testing. |
+| Status | PENDING |
+| Testing Result Link | [Insert Testing Result Link] |
+| Testing Date | [Insert Testing Date] |
+
+## Test Case 4: Update Message Successfully - API Discord
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-BE-05 |
+| Test Scenario | Verify successful modification of an existing Discord message created by the bot |
+| API Endpoint | `/api/v10/channels/{channel_id}/messages/{message_id}` |
+| HTTP Method | PATCH |
+| Preconditions | A valid Discord bot token, Channel ID, and an existing Message ID created by the bot are available. |
+| Test Steps | 1. Open Postman. 2. Set the HTTP method to PATCH. 3. Enter the Discord API endpoint with a valid Channel ID and Message ID. 4. Add the bot token in the Authorization header. 5. Select Body, then Raw and JSON. 6. Enter the updated message content. 7. Send the request. |
+| Expected Result | The API returns HTTP 200 OK and displays the updated message information in JSON format. The message content is successfully modified. |
+| Actual Result | To be filled in after testing. |
+| Status | PENDING |
+| Testing Result Link | [Insert Testing Result Link] |
+| Testing Date | [Insert Testing Date] |
+
+## Test Case 5: Delete Message Successfully - API Discord
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-BE-06 |
+| Test Scenario | Verify successful deletion of an existing Discord message created by the bot |
+| API Endpoint | `/api/v10/channels/{channel_id}/messages/{message_id}` |
+| HTTP Method | DELETE |
+| Preconditions | A valid Discord bot token, Channel ID, and an existing Message ID created by the bot are available. |
+| Test Steps | 1. Open Postman. 2. Set the HTTP method to DELETE. 3. Enter the Discord API endpoint with a valid Channel ID and Message ID. 4. Add the bot token in the Authorization header. 5. Send the request. 6. Verify that the message is no longer available in the Discord channel. |
+| Expected Result | The API returns HTTP 204 No Content, indicating that the message has been successfully deleted. |
+| Actual Result | To be filled in after testing. |
+| Status | PENDING |
+| Testing Result Link | [Insert Testing Result Link] |
+| Testing Date | [Insert Testing Date] |
