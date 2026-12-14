@@ -93,22 +93,6 @@
 | OUTPUT | [{"id":"1580247158941163550","type":4,"flags":0,"guild_id":"1580247157229883536","name":"Information","parent_id":null,"position":0,"permission_overwrites":[]},{"id":"1580247158941163551","type":0,"last_message_id":"1580256331225628796","flags":0,"guild_id":"1580247157229883536","name":"welcome-and-rules","parent_id":"1580247158941163550","rate_limit_per_user":0,"topic":null,"position":1,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163552","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"notes-resources","parent_id":"1580247158941163550","rate_limit_per_user":0,"topic":null,"position":2,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163553","type":4,"flags":0,"guild_id":"1580247157229883536","name":"Text Channels","parent_id":null,"position":3,"permission_overwrites":[]},{"id":"1580247158941163554","type":0,"last_message_id":"1582060508624982189","flags":0,"guild_id":"1580247157229883536","name":"general","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":4,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163555","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"homework-help","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":5,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163556","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"session-planning","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":6,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163557","type":0,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"off-topic","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":7,"permission_overwrites":[],"nsfw":false},{"id":"1580247158941163558","type":4,"flags":0,"guild_id":"1580247157229883536","name":"Voice Channels","parent_id":null,"position":8,"permission_overwrites":[]},{"id":"1580247158941163559","type":2,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"Lounge","parent_id":"1580247158941163558","rate_limit_per_user":0,"bitrate":64000,"user_limit":0,"rtc_region":null,"position":9,"permission_overwrites":[],"nsfw":false,"application_id":null},{"id":"1580247159285223615","type":2,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"Study Room 1","parent_id":"1580247158941163558","rate_limit_per_user":0,"bitrate":64000,"user_limit":0,"rtc_region":null,"position":10,"permission_overwrites":[],"nsfw":false,"application_id":null},{"id":"1580247159285223616","type":2,"last_message_id":null,"flags":0,"guild_id":"1580247157229883536","name":"Study Room 2","parent_id":"1580247158941163558","rate_limit_per_user":0,"bitrate":64000,"user_limit":0,"rtc_region":null,"position":11,"permission_overwrites":[],"nsfw":false,"application_id":null}]
 | Testing Date | [14 desember 2026] |
 
-## Test Case 1: Get Guild Channels - API Discord
-
-| Attribute | Description |
-|---|---|
-| Test Case ID | TC-BE-02 |
-| Test Scenario | Verify successful retrieval of all channels within a Discord server |
-| API Endpoint | `/api/v10/guilds/{guild_id}/channels` |
-| HTTP Method | GET |
-| Preconditions | A valid Discord bot token and Guild ID are available. The bot has access to the Discord server. |
-| Test Steps | 1. Open Postman. 2. Set the HTTP method to GET. 3. Enter the Discord API endpoint with a valid Guild ID. 4. Add the bot token in the Authorization header. 5. Send the request. |
-| Expected Result | The API returns HTTP 200 OK and displays a JSON array containing the available channels within the specified Discord server. |
-| Actual Result | To be filled in after testing. |
-| Status | PENDING |
-| Testing Result Link | [Insert Testing Result Link] |
-| Testing Date | [Insert Testing Date] |
-
 ## Test Case 2: Get Channel Information - API Discord
 
 | Attribute | Description |
