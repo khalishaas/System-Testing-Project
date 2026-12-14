@@ -1,3 +1,5 @@
+# FRONT END TESTING
+
 ## Test Case 1: Register Account Successfully – FRONT END Discord
 
 | Attribute | Description |
@@ -72,5 +74,7 @@
 | Expected Result | The system rejects the login attempt because the email address is not associated with an existing Discord account. An appropriate error message is displayed, and the user is not redirected to the Discord homepage. |
 | Actual Result | The system rejected the login attempt using an unregistered email address. An error message was displayed, and the user remained on the login page. |
 | Status | PASS |
+
+# BACK END TESTING
 
 
