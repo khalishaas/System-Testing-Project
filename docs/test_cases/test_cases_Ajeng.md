@@ -1,4 +1,4 @@
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/431dd357-0d6e-4a45-b78e-3af90cc55b06" /># FRONT END TESTING
+# FRONT END TESTING
 
 ## Test Case 1: Register Account Successfully – FRONT END Discord
 
