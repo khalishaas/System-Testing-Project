@@ -43,7 +43,7 @@
 | Actual Result | The first Discord server was successfully created using the required information. The server appeared in the server sidebar, and the user was redirected to the newly created server. |
 | Status | PASS |
 
-# Test Case 4: Create Text Channel Successfully – FRONT END Discord
+## Test Case 4: Create Text Channel Successfully – FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -58,7 +58,7 @@
 | Actual Result | The text channel was successfully created using the specified channel name. The newly created channel appeared under the Text Channels section in the server sidebar and could be accessed by the user. |
 | Status | PASS |
 
-# Test Case 5: Login Using an Unregistered Account – FRONT END Discord
+## Test Case 5: Login Using an Unregistered Account – FRONT END Discord
 
 | Attribute | Description |
 |---|---|
