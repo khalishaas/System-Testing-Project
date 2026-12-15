@@ -115,7 +115,6 @@
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to GET. 3. Enter the Discord API endpoint with a valid Channel ID. 4. Add the bot token in the Authorization header. 5. Send the request. |
 | Expected Result | The API returns HTTP 200 OK and displays the channel information, including the channel ID, name, and type in JSON format. |
 | Actual Result | The API successfully returned HTTP 200 OK and displayed the channel information in JSON format, including the channel ID, channel name (general), channel type (0), and other channel details. |
-| Status | PASS |. |
 | Status | PASS |
 | Testing Result Link | [{"id":"1580247158941163554","type":0,"last_message_id":"1582060508624982189","flags":0,"guild_id":"1580247157229883536","name":"general","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":4,"permission_overwrites":[],"nsfw":false}] |
 | Testing Date | [15 Desember 2026] |
@@ -132,7 +131,6 @@
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to POST. 3. Enter the Discord API endpoint with a valid Channel ID. 4. Add the bot token in the Authorization header. 5. Select Body, then Raw and JSON. 6. Enter a valid message content in JSON format. 7. Send the request. |
 | Expected Result | The API returns HTTP 200 OK and displays the newly created message information, including the message ID, channel ID, and message content in JSON format. |
 | Actual Result | The API successfully returned HTTP 200 OK and created a new message in the Discord channel. The response displayed the message ID, channel ID, message content, timestamp, and bot author information in JSON format. |
-| Status | PASS |. |
 | Status | PASS |
 | Testing Result Link | [{"type":0,"content":"Hello! This is a backend API testing message.","mentions":[],"mention_roles":[],"attachments":[],"embeds":[],"timestamp":"2026-12-15T15:52:34.694000+00:00","edited_timestamp":null,"flags":0,"components":[],"id":"1582425145371263131","channel_id":"1580247158941163554","author":{"id":"1582052130431172681","username":"TestingFP","avatar":null,"discriminator":"2880","public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,"global_name":null,"collectibles":null,"display_name_styles":null,"banner_color":null,"clan":null,"primary_guild":null},"pinned":false,"mention_everyone":false,"tts":false}] |
 | Testing Date | [15 Desember 2026] |
