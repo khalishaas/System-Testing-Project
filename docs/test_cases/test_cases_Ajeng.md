@@ -99,15 +99,16 @@
 |---|---|
 | Test Case ID | TC-BE-03 |
 | Test Scenario | Verify successful retrieval of channel information using a valid Channel ID |
-| API Endpoint | `/api/v10/channels/{channel_id}` |
+| API Endpoint | [https://discord.com/api/v10/channels/1580247158941163554] |
 | HTTP Method | GET |
 | Preconditions | A valid Discord bot token and Channel ID are available. The bot has access to the specified channel. |
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to GET. 3. Enter the Discord API endpoint with a valid Channel ID. 4. Add the bot token in the Authorization header. 5. Send the request. |
 | Expected Result | The API returns HTTP 200 OK and displays the channel information, including the channel ID, name, and type in JSON format. |
-| Actual Result | To be filled in after testing. |
-| Status | PENDING |
-| Testing Result Link | [Insert Testing Result Link] |
-| Testing Date | [Insert Testing Date] |
+| Actual Result | The API successfully returned HTTP 200 OK and displayed the channel information in JSON format, including the channel ID, channel name (general), channel type (0), and other channel details. |
+| Status | PASS |. |
+| Status | PASS |
+| Testing Result Link | [{"id":"1580247158941163554","type":0,"last_message_id":"1582060508624982189","flags":0,"guild_id":"1580247157229883536","name":"general","parent_id":"1580247158941163553","rate_limit_per_user":0,"topic":null,"position":4,"permission_overwrites":[],"nsfw":false}] |
+| Testing Date | [15 Desember 2026] |
 
 ## Test Case 3: Create Message Successfully - API Discord
 
@@ -115,15 +116,16 @@
 |---|---|
 | Test Case ID | TC-BE-04 |
 | Test Scenario | Verify successful creation and sending of a message to a Discord channel |
-| API Endpoint | `/api/v10/channels/{channel_id}/messages` |
+| API Endpoint | [https://discord.com/api/v10/channels/1580247158941163554/messages] |
 | HTTP Method | POST |
 | Preconditions | A valid Discord bot token and Channel ID are available. The bot has permission to view the channel and send messages. |
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to POST. 3. Enter the Discord API endpoint with a valid Channel ID. 4. Add the bot token in the Authorization header. 5. Select Body, then Raw and JSON. 6. Enter a valid message content in JSON format. 7. Send the request. |
 | Expected Result | The API returns HTTP 200 OK and displays the newly created message information, including the message ID, channel ID, and message content in JSON format. |
-| Actual Result | To be filled in after testing. |
-| Status | PENDING |
-| Testing Result Link | [Insert Testing Result Link] |
-| Testing Date | [Insert Testing Date] |
+| Actual Result | The API successfully returned HTTP 200 OK and created a new message in the Discord channel. The response displayed the message ID, channel ID, message content, timestamp, and bot author information in JSON format. |
+| Status | PASS |. |
+| Status | PASS |
+| Testing Result Link | [{"type":0,"content":"Hello! This is a backend API testing message.","mentions":[],"mention_roles":[],"attachments":[],"embeds":[],"timestamp":"2026-12-15T15:52:34.694000+00:00","edited_timestamp":null,"flags":0,"components":[],"id":"1582425145371263131","channel_id":"1580247158941163554","author":{"id":"1582052130431172681","username":"TestingFP","avatar":null,"discriminator":"2880","public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,"global_name":null,"collectibles":null,"display_name_styles":null,"banner_color":null,"clan":null,"primary_guild":null},"pinned":false,"mention_everyone":false,"tts":false}] |
+| Testing Date | [15 Desember 2026] |
 
 ## Test Case 4: Update Message Successfully - API Discord
 
@@ -136,10 +138,10 @@
 | Preconditions | A valid Discord bot token, Channel ID, and an existing Message ID created by the bot are available. |
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to PATCH. 3. Enter the Discord API endpoint with a valid Channel ID and Message ID. 4. Add the bot token in the Authorization header. 5. Select Body, then Raw and JSON. 6. Enter the updated message content. 7. Send the request. |
 | Expected Result | The API returns HTTP 200 OK and displays the updated message information in JSON format. The message content is successfully modified. |
-| Actual Result | To be filled in after testing. |
-| Status | PENDING |
-| Testing Result Link | [Insert Testing Result Link] |
-| Testing Date | [Insert Testing Date] |
+| Actual Result | The API successfully returned HTTP 200 OK and updated the existing Discord message. The response displayed the updated message content, message ID, channel ID, edited timestamp, and bot author information in JSON format. |
+| Status | PASS |
+| Testing Result Link | [{"type":0,"content":"This message has been successfully updated.","mentions":[],"mention_roles":[],"attachments":[],"embeds":[],"timestamp":"2026-12-15T15:52:34.694000+00:00","edited_timestamp":"2026-12-15T15:59:54.452312+00:00","flags":0,"components":[],"id":"1582425145371263131","channel_id":"1580247158941163554","author":{"id":"1582052130431172681","username":"TestingFP","avatar":null,"discriminator":null,"public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,"global_name":null,"collectibles":null,"display_name_styles":null,"banner_color":null,"clan":null,"primary_guild":null},"pinned":false,"mention_everyone":false,"tts":false}] |
+| Testing Date | [15 Desember 2026] |
 
 ## Test Case 5: Delete Message Successfully - API Discord
 
@@ -152,7 +154,7 @@
 | Preconditions | A valid Discord bot token, Channel ID, and an existing Message ID created by the bot are available. |
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to DELETE. 3. Enter the Discord API endpoint with a valid Channel ID and Message ID. 4. Add the bot token in the Authorization header. 5. Send the request. 6. Verify that the message is no longer available in the Discord channel. |
 | Expected Result | The API returns HTTP 204 No Content, indicating that the message has been successfully deleted. |
-| Actual Result | To be filled in after testing. |
-| Status | PENDING |
-| Testing Result Link | [Insert Testing Result Link] |
-| Testing Date | [Insert Testing Date] |
+| Actual Result | | Actual Result | The API successfully returned HTTP 204 No Content, indicating that the Discord message was deleted successfully. No response body was returned. |
+| Status | PASS |
+| Testing Result Link | [204 No Content] |
+| Testing Date | [15 Desember 2026] |
