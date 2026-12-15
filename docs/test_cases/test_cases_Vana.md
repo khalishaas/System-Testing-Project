@@ -144,7 +144,7 @@
 | Actual Result | The server was successfully muted through the Discord application. The mute settings were applied, and the server notification status was updated according to the selected mute duration. |
 | Status | PASS |
 | Testing Result Link | [Insert Testing Result Link] |
-| Testing Date | [16 DESEMBER 2026] |
+| Testing Date | [15 DESEMBER 2026] |
 
 ---
 
@@ -163,7 +163,7 @@
 | Actual Result | The image upload process was completed successfully. The selected image was uploaded and sent to the Discord text channel, where it appeared and could be viewed by the user. |
 | Status | PASS |
 | Testing Result Link | [Insert Testing Result Link] |
-| Testing Date | [16 DESEMBER 2026] |
+| Testing Date | [15 DESEMBER 2026] |
 
 ---
 
