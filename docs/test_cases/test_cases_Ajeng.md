@@ -14,6 +14,8 @@
 | Expected Result | The system successfully accepts the registration information. The account is created, and the user is directed to the Discord application or the required verification process. |
 | Actual Result | The registration process was completed successfully using valid information that followed all Discord registration requirements. The account was successfully created. |
 | Status | PASS |
+| Actual Result |  |
+| Testing Date | [14 desember 2026] |
 
 ## Test Case 2: Login Account Successfully – FRONT END Discord
 
@@ -29,6 +31,8 @@
 | Expected Result | The system successfully authenticates the user's credentials and redirects the user to the Discord application homepage. The user's account and server list are displayed. |
 | Actual Result | The user successfully logged in using valid account credentials and was redirected to the Discord application homepage. |
 | Status | PASS |
+| Actual Result |  |
+| Testing Date | [14 desember 2026] |
 
 ## Test Case 3: Create First Discord Server Successfully – FRONT END Discord
 
@@ -44,6 +48,8 @@
 | Expected Result | The system successfully creates the first Discord server. The newly created server appears in the server sidebar, and the user is redirected to the new server. |
 | Actual Result | The first Discord server was successfully created using the required information. The server appeared in the server sidebar, and the user was redirected to the newly created server. |
 | Status | PASS |
+| Actual Result |  |
+| Testing Date | [14 desember 2026] |
 
 ## Test Case 4: Create Text Channel Successfully – FRONT END Discord
 
@@ -59,6 +65,8 @@
 | Expected Result | The system successfully creates the new text channel. The channel appears under the Text Channels section in the server sidebar, and the user can open and access the newly created channel. |
 | Actual Result | The text channel was successfully created using the specified channel name. The newly created channel appeared under the Text Channels section in the server sidebar and could be accessed by the user. |
 | Status | PASS |
+| Actual Result |  |
+| Testing Date | [14 desember 2026] |
 
 ## Test Case 5: Login Using an Unregistered Account – FRONT END Discord
 
@@ -74,6 +82,8 @@
 | Expected Result | The system rejects the login attempt because the email address is not associated with an existing Discord account. An appropriate error message is displayed, and the user is not redirected to the Discord homepage. |
 | Actual Result | The system rejected the login attempt using an unregistered email address. An error message was displayed, and the user remained on the login page. |
 | Status | PASS |
+| Actual Result |  |
+| Testing Date | [14 desember 2026] |
 
 # BACK END TESTING
 
