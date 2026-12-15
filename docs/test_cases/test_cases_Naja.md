@@ -91,21 +91,22 @@
 
 # BACKEND API TESTING Discord
 
-## TC-BE-11 — Get Current Bot User
+
+## TC-BE-11 — Get Guild Prune Count
 
 | Attribute | Description |
 |---|---|
 | Test Case ID | TC-BE-11 |
-| Test Scenario | Verify successful retrieval of the current Discord bot user information. |
-| API Endpoint | `https://discord.com/api/v10/users/@me` |
+| Test Scenario | Verify that the API can retrieve the number of inactive members eligible for pruning in a Discord server. |
+| API Endpoint | `https://discord.com/api/v10/guilds/977184507532836925/prune?days=7` |
 | HTTP Method | GET |
-| Preconditions | A valid Discord bot token is available and configured in Postman. |
-| Test Steps | 1. Open Postman. 2. Set HTTP method to GET. 3. Enter the Discord API endpoint. 4. Configure Authorization using a valid bot token. 5. Click Send. |
-| Expected Result | The API returns HTTP 200 OK and displays the current bot user information in JSON format. |
-| Actual Result | HTTP 200 OK. The API successfully returned the Discord bot user information. |
+| Preconditions | A valid Discord bot token is available. The bot has the required permissions to access the Guild Prune Count endpoint. |
+| Test Steps | 1. Open Postman. 2. Set the HTTP method to GET. 3. Enter the Guild Prune Count endpoint. 4. Configure Authorization using a valid Discord bot token. 5. Add the query parameter `days` with value `7`. 6. Click Send. 7. Observe the response returned by the API. |
+| Expected Result | The API returns HTTP 200 OK and displays the number of members eligible for pruning in JSON format. |
+| Actual Result | The API successfully returned HTTP 200 OK with a response indicating that 2 members are eligible for pruning. |
 | Status | PASS |
-| Dataset | Valid bot token. |
-| Output | `{"id":"1582360666310844569","username":"API Testing Naja","avatar":null,"discriminator":"7555","public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,"global_name":null,"avatar_decoration_data":null,"collectibles":null,"display_name_styles":null,"banner_color":null,"clan":null,"primary_guild":null,"mfa_enabled":false,"locale":"en-US","premium_type":0,"email":null,"verified":true,"bio":""}` |
+| Dataset | Valid bot token; Guild ID: `977184507532836925`; Days: `7`. |
+| Output | `{ "pruned": 2 }` |
 | Status Date | 15 December 2026 |
 
 ---
