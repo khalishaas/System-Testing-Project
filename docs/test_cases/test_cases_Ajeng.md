@@ -133,7 +133,7 @@
 |---|---|
 | Test Case ID | TC-BE-05 |
 | Test Scenario | Verify successful modification of an existing Discord message created by the bot |
-| API Endpoint | `/api/v10/channels/{channel_id}/messages/{message_id}` |
+| API Endpoint |[https://discord.com/api/v10/channels/1580247158941163554/messages/1582425145371263131] |
 | HTTP Method | PATCH |
 | Preconditions | A valid Discord bot token, Channel ID, and an existing Message ID created by the bot are available. |
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to PATCH. 3. Enter the Discord API endpoint with a valid Channel ID and Message ID. 4. Add the bot token in the Authorization header. 5. Select Body, then Raw and JSON. 6. Enter the updated message content. 7. Send the request. |
@@ -149,7 +149,7 @@
 |---|---|
 | Test Case ID | TC-BE-06 |
 | Test Scenario | Verify successful deletion of an existing Discord message created by the bot |
-| API Endpoint | `/api/v10/channels/{channel_id}/messages/{message_id}` |
+| API Endpoint | [https://discord.com/api/v10/channels/1580247158941163554/messages/1582425145371263131] |
 | HTTP Method | DELETE |
 | Preconditions | A valid Discord bot token, Channel ID, and an existing Message ID created by the bot are available. |
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to DELETE. 3. Enter the Discord API endpoint with a valid Channel ID and Message ID. 4. Add the bot token in the Authorization header. 5. Send the request. 6. Verify that the message is no longer available in the Discord channel. |
