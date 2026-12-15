@@ -154,7 +154,7 @@
 | Preconditions | A valid Discord bot token, Channel ID, and an existing Message ID created by the bot are available. |
 | Test Steps | 1. Open Postman. 2. Set the HTTP method to DELETE. 3. Enter the Discord API endpoint with a valid Channel ID and Message ID. 4. Add the bot token in the Authorization header. 5. Send the request. 6. Verify that the message is no longer available in the Discord channel. |
 | Expected Result | The API returns HTTP 204 No Content, indicating that the message has been successfully deleted. |
-| Actual Result | | Actual Result | The API successfully returned HTTP 204 No Content, indicating that the Discord message was deleted successfully. No response body was returned. |
+| Actual Result | The API successfully returned HTTP 204 No Content, indicating that the Discord message was deleted successfully. No response body was returned. |
 | Status | PASS |
 | Testing Result Link | [204 No Content] |
 | Testing Date | [15 Desember 2026] |
