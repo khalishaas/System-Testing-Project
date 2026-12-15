@@ -1,18 +1,91 @@
 
-## Test Case frontend 11: Edit Profile Successfully 
+
+# FRONT END TESTING Discord
+
+
+## TC-FE-11 — Edit Profile
 
 | Attribute | Description |
 |---|---|
 | Test Case ID | TC-FE-11 |
-| Test Scenario | Verify successful profile editing by updating user profile information |
-| Application | Discord |
-| Feature | Edit Profile |
-| Test Type | Positive Testing |
-| Preconditions | User has an existing Discord account and has successfully logged in. |
-| Test Steps | 1. Open the Discord application. 2. Navigate to User Settings. 3. Open the Profiles section. 4. Click Edit Profile. 5. Update the display name or other editable profile information. 6. Click Save Changes. 7. Reopen the profile to verify the updated information. |
-| Expected Result | The system successfully saves the updated profile information. The changes are displayed on the user's Discord profile. |
-| Actual Result | The profile information was successfully updated and displayed according to the submitted changes. |
-| Status | PASS |
+| Test Scenario | Verify that users can edit and update their profile information. |
+| Preconditions | The user has successfully logged in and can access the profile page. |
+| Test Steps | 1. Open the application. 2. Navigate to the Profile page. 3. Click the Edit Profile button. 4. Update the available profile information. 5. Click the Save or Update button. 6. Observe the updated profile. |
+| Expected Result | The application successfully saves the updated profile information and displays the latest profile data. |
+| Actual Result | [Fill in based on testing results] |
+| Status | [PASS / FAIL] |
+| Dataset | Updated profile information. |
+| Output | [Insert screenshot of updated profile] |
+| Status Date | 7 December 2026 |
+
+---
+
+## TC-FE-12 — View Server Information
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-FE-12 |
+| Test Scenario | Verify that users can view Discord server information. |
+| Preconditions | The user has access to a Discord server. |
+| Test Steps | 1. Open the application. 2. Navigate to the server list. 3. Select the server named "mabar guys". 4. Observe the displayed server information. |
+| Expected Result | The application displays the selected server information correctly. |
+| Actual Result | [Fill in based on testing results] |
+| Status | [PASS / FAIL] |
+| Dataset | Server name: mabar guys. |
+| Output | [Insert screenshot of server information] |
+| Status Date | 7 December 2026 |
+
+---
+
+## TC-FE-13 — View Channel Information
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-FE-13 |
+| Test Scenario | Verify that users can view information about a Discord text channel. |
+| Preconditions | The user has access to a Discord server containing at least one text channel. |
+| Test Steps | 1. Open the application. 2. Select a Discord server. 3. Select an available text channel. 4. Observe the channel information displayed on the page. |
+| Expected Result | The application displays the selected channel and its information correctly. |
+| Actual Result | [Fill in based on testing results] |
+| Status | [PASS / FAIL] |
+| Dataset | An existing text channel in the Discord server. |
+| Output | [Insert screenshot of channel information] |
+| Status Date | 7 December 2026 |
+
+---
+
+## TC-FE-14 — Send Message
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-FE-14 |
+| Test Scenario | Verify that users can send a message in a Discord text channel. |
+| Preconditions | The user has access to a Discord server and permission to send messages in the selected text channel. |
+| Test Steps | 1. Open the application. 2. Select a Discord server. 3. Open a text channel. 4. Enter a message in the message input field. 5. Click the Send button. 6. Observe the message displayed in the channel. |
+| Expected Result | The message is successfully sent and displayed in the selected text channel. |
+| Actual Result | [Fill in based on testing results] |
+| Status | [PASS / FAIL] |
+| Dataset | Message content: "Hello, Discord!" |
+| Output | [Insert screenshot of the sent message] |
+| Status Date | 7 December 2026 |
+
+---
+
+## TC-FE-15 — Edit Message
+
+| Attribute | Description |
+|---|---|
+| Test Case ID | TC-FE-15 |
+| Test Scenario | Verify that users can edit a previously sent message. |
+| Preconditions | The user has sent a message in a Discord text channel and has permission to edit it. |
+| Test Steps | 1. Open the application. 2. Navigate to the text channel containing the message. 3. Select the previously sent message. 4. Click the Edit Message option. 5. Modify the message content. 6. Save the changes. 7. Observe the updated message. |
+| Expected Result | The application successfully updates the message and displays the edited content in the text channel. |
+| Actual Result | [Fill in based on testing results] |
+| Status | [PASS / FAIL] |
+| Dataset | Original message: "Hello, Discord!" Updated message: "Hello, everyone!" |
+| Output | [Insert screenshot of the edited message] |
+| Status Date | 7 December 2026 |
+
 
 
 
