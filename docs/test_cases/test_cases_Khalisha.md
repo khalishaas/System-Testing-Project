@@ -1,8 +1,6 @@
 ## Test Case 11: Get Current Bot User - API Discord
 
-### BE-06 – Valid Bot Token
-
-### BE-06 – Valid Bot Token
+## BE-06 – Valid Bot Token
 
 | **Field** | **Details** |
 |---|---|
@@ -15,10 +13,14 @@
 | **Bearer Key/Token (Optional)** | Valid Bot Token (Redacted) |
 | **PIC** | Khalisha |
 | **Timestamp** | 9 December 2026 |
-| **Response Output** | HTTP 200 OK – Bot information successfully retrieved. |
+| **Response Output** | 200 OK – Bot information successfully retrieved |
+| **Response Body** | JSON response containing 23 fields, including bot ID, username, and `"bot": true` |
 | **Log Console** | GET https://discord.com/api/v10/users/@me |
 | **Test Result** | PASSED |
-** Response Body: **
+
+### Response Body
+
+```json
 {
   "id": "1580239138949562470",
   "username": "System Testing Project",
@@ -43,6 +45,7 @@
   "verified": true,
   "bio": ""
 }
+```
 
 ## Test Case 12: Invalid Bot Token 
 
