@@ -1,16 +1,50 @@
 ## Test Case 11: Get Current Bot User - API Discord
 
-| Attribute | Description |
+### BE-06 – Valid Bot Token
+
+### BE-06 – Valid Bot Token
+
+| **Field** | **Details** |
 |---|---|
-| Test Case ID | TC-BE-06 |
-| Test Scenario | Verify current bot user information |
-| API Endpoint | `/api/v10/users/@me` |
-| HTTP Method | GET |
-| Preconditions | A valid Discord bot token is available |
-| Test Steps | 1. Open Postmann. 2. Set the HTTP method to GET. 3. Enter the Discord API endpoint. 4. Add the bot token in the Authorization header. 5. Send the request. |
-| Expected Result | The API returns HTTP 200 OK and the bot user information in JSON format. |
-| Actual Result | The API returned the bot ID, username, and bot status in the response. |
-| Status | PASS |
+| **Test Case** | BE-06 |
+| **Scenario** | Valid Bot Token |
+| **Test Data** | Valid Discord Bot Token |
+| **Expected** | Status 200 OK, bot information returned completely |
+| **URL/API Routes** | `GET https://discord.com/api/v10/users/@me` |
+| **Parameters/Params** | None |
+| **Bearer Key/Token (Optional)** | Valid Bot Token (Redacted) |
+| **PIC** | Khalisha |
+| **Timestamp** | 9 December 2026 |
+| **Response Output** | HTTP 200 OK – Bot information successfully retrieved. |
+| **Response Body** | ```json
+{
+  "id": "1580239138949562470",
+  "username": "System Testing Project",
+  "avatar": null,
+  "discriminator": "0860",
+  "public_flags": 0,
+  "flags": 0,
+  "bot": true,
+  "banner": null,
+  "accent_color": null,
+  "global_name": null,
+  "avatar_decoration_data": null,
+  "collectibles": null,
+  "display_name_styles": null,
+  "banner_color": null,
+  "clan": null,
+  "primary_guild": null,
+  "mfa_enabled": false,
+  "locale": "en-US",
+  "premium_type": 0,
+  "email": null,
+  "verified": true,
+  "bio": ""
+}
+``` |
+| **Log Console** | GET https://discord.com/api/v10/users/@me |
+| **Test Result** | PASSED |
+
 
 ## Test Case 12: Invalid Bot Token 
 
