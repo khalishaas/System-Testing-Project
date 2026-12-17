@@ -49,14 +49,29 @@
 
 ## Test Case 12: Invalid Bot Token 
 
-| Attribute | Description |
+### BE-07 – Invalid Bot Token
+
+| **Field** | **Details** |
 |---|---|
-| Test Case ID | TC-BE-07 |
-| Test Scenario | Verify API authentication with an invalid bot token |
-| API Endpoint | `/api/v10/users/@me` |
-| HTTP Method | GET |
-| Preconditions | An invalid bot token is used |
-| Test Steps | 1. Open Postmann. 2. Enter the Discord API endpoint. 3. Use invalid bot token in the Authorization header. 4. Send the request. |
-| Expected Result | The API returns HTTP 401 Unauthorized. |
-| Actual Result | The API returned HTTP 401 Unauthorized. |
-| Status | PASS |
+| **Test Case** | BE-07 |
+| **Scenario** | Invalid Bot Token |
+| **Test Data** | Invalid token (`InvalidbottesTIng`) |
+| **Expected** | Status 401 Unauthorized |
+| **URL/API Routes** | `GET https://discord.com/api/v10/users/@me` |
+| **Parameters/Params** | None |
+| **Bearer Key/Token (Optional)** | Invalid Bot Token (Redacted) |
+| **PIC** | Khalisha |
+| **Timestamp** |9 December 2026 |
+| **Response Output** | HTTP 401 Unauthorized |
+| **Response Body** | `{"message": "401: Unauthorized", "code": 0}` |
+| **Log Console** | GET https://discord.com/api/v10/users/@me. Execution time: 301.79 ms. |
+| **Test Result** | PASSED |
+
+**Response Body:**
+
+```json
+{
+  "message": "401: Unauthorized",
+  "code": 0
+}
+```
