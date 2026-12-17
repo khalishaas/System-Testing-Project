@@ -16,7 +16,9 @@
 | **PIC** | Khalisha |
 | **Timestamp** | 9 December 2026 |
 | **Response Output** | HTTP 200 OK – Bot information successfully retrieved. |
-| **Response Body** | ```json
+| **Log Console** | GET https://discord.com/api/v10/users/@me |
+| **Test Result** | PASSED |
+** Response Body: **
 {
   "id": "1580239138949562470",
   "username": "System Testing Project",
@@ -41,10 +43,6 @@
   "verified": true,
   "bio": ""
 }
-``` |
-| **Log Console** | GET https://discord.com/api/v10/users/@me |
-| **Test Result** | PASSED |
-
 
 ## Test Case 12: Invalid Bot Token 
 
