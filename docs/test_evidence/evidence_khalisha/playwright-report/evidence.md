@@ -24,6 +24,8 @@
 - Skipped: 0
 
 ## Test Evidence
+<img width="1307" height="900" alt="Screenshot 2026-12-25 at 20 11 05" src="https://github.com/user-attachments/assets/d85fa7a4-01ce-441c-861b-21c1da8c88ef" />
+
 
 ### FE-06 – Create Message Thread
 
@@ -46,3 +48,4 @@
 ![FE-10 Logout from Discord](../test-results/FE-10_Logout.png)
 
 **Overall Result: PASSED**
+
