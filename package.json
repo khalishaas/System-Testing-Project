@@ -22,6 +22,8 @@
   },
   "homepage": "https://github.com/khalishaas/System-Testing-Project#readme",
   "devDependencies": {
-    "@playwright/test": "^1.65.2"
+    "@playwright/test": "^1.66.0",
+    "playwright": "^1.66.0",
+    "playwright-core": "^1.66.0"
   }
 }

@@ -1,6 +1,6 @@
 # Discord Frontend Testing Evidence
 
-**Tester:** Khalisha Saffana
+**Tester:** Khalisha Saffana  
 **Testing Tool:** Playwright  
 **Application:** Discord  
 **Browser:** Chromium  
@@ -11,7 +11,7 @@
 | Test ID | Test Scenario | Result |
 |---|---|---|
 | FE-06 | Create Message Thread | Passed |
-| FE-07 | Edit Own Message | Passed |
+| FE-07 | Mark Message as Unread | Passed |
 | FE-08 | Add Reaction to Message | Passed |
 | FE-09 | Reply to Message | Passed |
 | FE-10 | Logout from Discord | Passed |
@@ -23,11 +23,26 @@
 - Failed: 0
 - Skipped: 0
 
-## Evidence Files
+## Test Evidence
 
-- `playwright-report/`: HTML test execution report.
-- `test-results/`: Test screenshots and execution traces.
+### FE-06 – Create Message Thread
+
+![FE-06 Create Message Thread](test-results/FE-06_Create_Thread.png)
+
+### FE-07 – Mark Message as Unread
+
+![FE-07 Mark Message as Unread](test-results/FE-07_Mark_Unread.png)
+
+### FE-08 – Add Reaction to Message
+
+![FE-08 Add Reaction to Message](test-results/FE-08_Add_Reaction.png)
+
+### FE-09 – Reply to Message
+
+![FE-09 Reply to Message](test-results/FE-09_Reply_Message.png)
+
+### FE-10 – Logout from Discord
+
+![FE-10 Logout from Discord](test-results/FE-10_Logout.png)
 
 **Overall Result: PASSED**
-
-<img width="1503" height="899" alt="Screenshot 2026-12-24 at 21 20 22" src="https://github.com/user-attachments/assets/f83c4982-8c4d-4a68-b4f7-17e114c9d94c" />

@@ -19,3 +19,11 @@ Thumbs.db
 
 # Dependencies
 node_modules/
+ 
+# Playwright authentication
+.auth/
+playwright/.auth/
+
+# Generated Playwright reports (project root only)
+/playwright-report/
+/test-results/
