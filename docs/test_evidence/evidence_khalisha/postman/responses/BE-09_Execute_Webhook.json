@@ -1,0 +1,31 @@
+{
+    "type": 0,
+    "content": "BE-09 Webhook execution test successful!",
+    "mentions": [],
+    "mention_roles": [],
+    "attachments": [],
+    "embeds": [],
+    "timestamp": "2026-12-25T15:05:08.399000+00:00",
+    "edited_timestamp": null,
+    "flags": 0,
+    "components": [],
+    "id": "1586037085800898661",
+    "channel_id": "1585495788375773297",
+    "author": {
+        "id": "1586034016811876493",
+        "username": "testing-be06",
+        "avatar": null,
+        "discriminator": "0000",
+        "public_flags": 0,
+        "flags": 0,
+        "bot": true,
+        "global_name": null,
+        "clan": null,
+        "primary_guild": null
+    },
+    "pinned": false,
+    "mention_everyone": false,
+    "tts": false,
+    "application_id": "1585496443681243268",
+    "webhook_id": "1586034016811876493"
+}
