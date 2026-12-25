@@ -1,0 +1,30 @@
+
+{
+    "application_id": "1585496443681243268",
+    "avatar": null,
+    "channel_id": "1585495788375773297",
+    "guild_id": "1585495787708874784",
+    "id": "1586034016811876493",
+    "name": "testing-be06",
+    "type": 1,
+    "user": {
+        "id": "1585496443681243268",
+        "username": "khalisha system testing",
+        "avatar": "6962feb8b59c9bca4d9ef09ca3d296fb",
+        "discriminator": "8054",
+        "public_flags": 0,
+        "flags": 0,
+        "bot": true,
+        "banner": null,
+        "accent_color": null,
+        "global_name": null,
+        "avatar_decoration_data": null,
+        "collectibles": null,
+        "display_name_styles": null,
+        "banner_color": null,
+        "clan": null,
+        "primary_guild": null
+    },
+    "token": "REDACTED",
+    "url": "https://discord.com/api/webhooks/1586034016811876493/[REDACTED]"
+}
